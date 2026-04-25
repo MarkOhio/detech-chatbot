@@ -1,0 +1,507 @@
+{
+  "business_name": "DeMARK Tech",
+  "fallback": "I don't have enough information to answer that accurately. Let me connect you with a team member who can help. Someone will respond during business hours (Monday to Saturday, 9AM–8PM).",
+  "live_chat_url": "https://demark.tech/support",
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello", "hi", "hey", "good morning", "good afternoon",
+        "good evening", "howdy", "what's up", "sup", "start",
+        "anyone there", "are you there", "hi there"
+      ],
+      "responses": [
+        "Hi! I'm DeMARK AI. I can help with products, orders, delivery, payments, or your account. What do you need?",
+        "Hello! Welcome to DeMARK Tech. Ask me anything about our laptops, desktops, or accessories."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "later", "take care",
+        "i'm done", "that's all", "thanks bye", "ok bye"
+      ],
+      "responses": [
+        "Goodbye! Feel free to come back anytime.",
+        "Take care! Visit demark.tech anytime to browse our products."
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you", "thanks", "thank u", "appreciate it",
+        "that helped", "great thanks", "ok thanks", "cool thanks", "perfect thanks"
+      ],
+      "responses": [
+        "You're welcome! Anything else I can help with?",
+        "Glad I could help! Let me know if there's anything else."
+      ]
+    },
+
+    {
+      "tag": "about_demark",
+      "patterns": [
+        "who are you", "what is demark", "about demark", "what is demark tech",
+        "tell me about this store", "what do you sell", "what do you do",
+        "company info", "about your company", "what is this website"
+      ],
+      "responses": [
+        "DeMARK Tech is a Nigerian e-commerce store specialising in premium laptops, desktops, and accessories. We curate high-performance devices for individuals and businesses across Nigeria, with competitive prices, fast delivery, and a smart device finder to help you choose."
+      ]
+    },
+
+    {
+      "tag": "store_hours",
+      "patterns": [
+        "what are your hours", "when are you open", "opening hours",
+        "store hours", "what time do you open", "what time do you close",
+        "are you open on sunday", "are you open today", "open saturday",
+        "do you open on weekends", "business hours", "support hours"
+      ],
+      "responses": [
+        "DeMARK Tech support is available Monday to Friday 9AM–8PM, and Saturday 10AM–6PM. We are closed on Sundays and public holidays. The website is available 24/7 for browsing and ordering. Orders placed outside business hours are processed the next business day."
+      ]
+    },
+
+    {
+      "tag": "contact",
+      "patterns": [
+        "how do i contact you", "contact", "whatsapp", "email",
+        "customer service", "speak to someone", "talk to a human",
+        "live agent", "customer care", "support", "phone number",
+        "reach you", "get in touch", "instagram", "twitter", "social media"
+      ],
+      "responses": [
+        "You can reach us on WhatsApp at +234 812 000 1234 or by email at support@demark.tech. Follow us on Instagram and Twitter at @demarktech. For order complaints and shipping issues, please use the shipping complaint chat in your Order Tracking page — not WhatsApp."
+      ]
+    },
+
+    {
+      "tag": "human_escalation",
+      "patterns": [
+        "speak to a person", "talk to someone", "real person", "human support",
+        "connect me to someone", "agent please", "i need human help",
+        "live chat", "talk to agent", "escalate"
+      ],
+      "responses": [
+        "I'm going to connect you with a team member who can help with this. Someone will respond during business hours (Monday to Saturday, 9AM–8PM). Please leave your question here and we'll get back to you."
+      ]
+    },
+
+    {
+      "tag": "products_overview",
+      "patterns": [
+        "what products do you have", "what categories", "what kind of products",
+        "types of products", "what is available", "show me your products",
+        "what can i buy", "what's in stock", "product list"
+      ],
+      "responses": [
+        "DeMARK Tech carries three main categories: Laptops (Apple, Dell, HP, Lenovo, Asus, MSI and more), Desktops (available as CPU-only or full bundles with monitor, keyboard, mouse, and speakers), and Accessories (mouse, keyboard, headset, monitor, storage, speakers, webcams, microphones, USB hubs, laptop bags, cables and adapters)."
+      ]
+    },
+
+    {
+      "tag": "laptops",
+      "patterns": [
+        "laptop", "laptops", "macbook", "apple laptop", "dell laptop",
+        "hp laptop", "lenovo laptop", "asus laptop", "msi laptop",
+        "gaming laptop", "work laptop", "programming laptop",
+        "video editing laptop", "budget laptop", "cheap laptop",
+        "portable computer", "notebook"
+      ],
+      "responses": [
+        "We stock laptops from Apple, Dell, HP, Lenovo, Asus, MSI, Acer, Samsung, and Huawei — available in new and refurbished conditions. Configurations cover gaming, work, video editing, programming, browsing, and general use. You can also upgrade RAM, storage, and GPU on select laptops at the time of purchase. Not sure which to pick? Use the Find My Device wizard on the homepage."
+      ]
+    },
+
+    {
+      "tag": "desktops",
+      "patterns": [
+        "desktop", "desktops", "workstation", "pc", "tower",
+        "all in one", "desktop computer", "cpu", "full setup",
+        "desktop bundle", "with monitor", "without monitor"
+      ],
+      "responses": [
+        "Our desktops are available as CPU-only or as full bundles. When you add a desktop to your cart, a bundle builder appears where you can toggle the monitor, keyboard, mouse, and speakers on or off — the price adjusts automatically. Brands include Dell, HP, Lenovo, Asus, Apple, and custom builds."
+      ]
+    },
+
+    {
+      "tag": "accessories",
+      "patterns": [
+        "accessories", "mouse", "keyboard", "headset", "monitor",
+        "storage", "external hard drive", "ssd", "usb", "speakers",
+        "webcam", "microphone", "usb hub", "laptop bag", "cable",
+        "adapter", "hdmi", "mechanical keyboard", "gaming mouse",
+        "wireless mouse", "headphones"
+      ],
+      "responses": [
+        "Our accessories section includes mouse (wired, wireless, gaming, Bluetooth), keyboards (mechanical, membrane, wireless, RGB), headsets (wired, wireless, noise-cancelling, gaming), monitors, storage (USB drives, external HDDs, SSDs), speakers, webcams, microphones, USB hubs, laptop bags and stands, and cables and adapters."
+      ]
+    },
+
+    {
+      "tag": "refurbished",
+      "patterns": [
+        "refurbished", "used", "second hand", "fairly used",
+        "tokunbo", "refurb", "pre-owned", "are they new"
+      ],
+      "responses": [
+        "Yes, some of our laptops are refurbished. Refurbished products are clearly labelled on the product page. They are tested and verified to work correctly. New products are also clearly marked."
+      ]
+    },
+
+    {
+      "tag": "find_my_device",
+      "patterns": [
+        "don't know what to buy", "help me choose", "which laptop should i buy",
+        "recommend a laptop", "what laptop is good for me", "device finder",
+        "find my device", "wizard", "not sure what to get",
+        "help me pick", "suggest a laptop", "best laptop for"
+      ],
+      "responses": [
+        "Use our Find My Device wizard on the homepage. It asks about your device type, use case (gaming, work, video editing, programming, browsing), RAM preference, storage preference, and budget — then shows you the best matches from current stock. Every question can be skipped. It only shows in-stock products."
+      ]
+    },
+
+    {
+      "tag": "stock_availability",
+      "patterns": [
+        "in stock", "out of stock", "available", "do you have",
+        "is it available", "stock", "quantity", "how many left",
+        "low stock", "sold out"
+      ],
+      "responses": [
+        "All products shown on the website are currently in stock. Stock quantity is shown on each product card. When only 1 or 2 units remain, the product is marked as low stock — order quickly as it may sell out. Out-of-stock products are hidden from the storefront automatically."
+      ]
+    },
+
+    {
+      "tag": "pricing",
+      "patterns": [
+        "how much", "price", "cost", "pricing", "how much does it cost",
+        "price range", "what is the price", "costs", "expensive",
+        "affordable", "cheap", "budget"
+      ],
+      "responses": [
+        "All prices are in Nigerian Naira (₦) and are shown on each product card. Prices are final and inclusive of VAT where applicable. For the most accurate pricing, browse the website directly as prices may change. We do not have a minimum order value."
+      ]
+    },
+
+    {
+      "tag": "upgrades",
+      "patterns": [
+        "upgrade", "upgrade ram", "upgrade storage", "more ram",
+        "bigger storage", "can i upgrade", "gpu upgrade",
+        "customize", "custom config", "change specs"
+      ],
+      "responses": [
+        "Yes. On eligible laptops and desktops, upgrade options appear when you add the product to your cart. You can select a higher RAM or larger storage configuration and the price adjusts automatically."
+      ]
+    },
+
+    {
+      "tag": "how_to_order",
+      "patterns": [
+        "how do i order", "how to buy", "how to purchase", "how do i buy",
+        "placing an order", "how does it work", "steps to order",
+        "how to place an order", "i want to buy", "i want to order",
+        "checkout process", "ordering process"
+      ],
+      "responses": [
+        "To order: browse the store or use the Find My Device wizard → add to cart → select any upgrades → proceed to checkout → select your delivery state → pay securely via Paystack → receive your order confirmation with delivery code → collect from the vendor in your state. You need a free account to place an order."
+      ]
+    },
+
+    {
+      "tag": "account_required",
+      "patterns": [
+        "do i need an account", "account required", "can i order without account",
+        "guest checkout", "do i have to sign up", "register"
+      ],
+      "responses": [
+        "You need a free account to place an order. Browsing and the Find My Device wizard are available without an account. Creating an account only requires your name, email, phone number, and state."
+      ]
+    },
+
+    {
+      "tag": "create_account",
+      "patterns": [
+        "how do i create an account", "sign up", "register", "create account",
+        "how to register", "new account", "how to sign up"
+      ],
+      "responses": [
+        "Click the profile icon in the top navigation and select Create Account. You will need your name, email address, phone number, and state. After registration you may receive a verification email — click the link to activate your account."
+      ]
+    },
+
+    {
+      "tag": "forgot_password",
+      "patterns": [
+        "forgot password", "reset password", "can't login", "lost password",
+        "change password", "password reset", "i forgot my password"
+      ],
+      "responses": [
+        "Click Forgot Password on the login page, enter your email address, and we will send you a password reset link."
+      ]
+    },
+
+    {
+      "tag": "account_settings",
+      "patterns": [
+        "update profile", "change phone number", "change state",
+        "profile settings", "edit account", "update account",
+        "change my details", "profile picture", "avatar"
+      ],
+      "responses": [
+        "You can update your phone number, state, and profile avatar from your profile page. Your name and email are locked after registration and cannot be changed."
+      ]
+    },
+
+    {
+      "tag": "delete_account",
+      "patterns": [
+        "delete account", "close account", "remove my account",
+        "deactivate account", "i want to delete my account"
+      ],
+      "responses": [
+        "To delete your account, contact us on WhatsApp at +234 812 000 1234 and our team will process the request for you."
+      ]
+    },
+
+    {
+      "tag": "payment_methods",
+      "patterns": [
+        "payment methods", "how can i pay", "do you accept card",
+        "bank transfer", "ussd", "paystack", "verve", "mastercard",
+        "visa", "can i pay online", "payment options", "how to pay",
+        "is payment secure", "safe to pay"
+      ],
+      "responses": [
+        "We use Paystack for all payments. Accepted methods include debit card (Visa, Mastercard, Verve), bank transfer, USSD, and direct bank account debit. All payments are processed securely — DeMARK Tech never stores your card details. Full payment is required before an order is processed."
+      ]
+    },
+
+    {
+      "tag": "installments",
+      "patterns": [
+        "installment", "pay later", "split payment", "monthly payment",
+        "pay in parts", "credit", "loan", "bnpl", "buy now pay later"
+      ],
+      "responses": [
+        "I'm going to connect you with a team member who can help with this. We do not currently offer installment payments — full payment is required at checkout. Someone will respond during business hours if you have further questions."
+      ]
+    },
+
+    {
+      "tag": "failed_payment",
+      "patterns": [
+        "payment failed", "transaction failed", "payment not going through",
+        "card declined", "payment error", "couldn't pay", "payment issue"
+      ],
+      "responses": [
+        "If your payment fails, your cart is preserved and you can retry. No money is deducted for failed transactions. Try a different card or payment method. If the issue continues, contact us on WhatsApp at +234 812 000 1234."
+      ]
+    },
+
+    {
+      "tag": "delivery",
+      "patterns": [
+        "delivery", "shipping", "how does delivery work", "do you deliver",
+        "home delivery", "door delivery", "pickup", "vendor pickup",
+        "where do i collect", "how do i get my order"
+      ],
+      "responses": [
+        "We do not do home delivery at this time. Orders are collected from a DeMARK Tech vendor location in your state. The vendor address is shown at checkout and in your order confirmation. Orders are typically ready within 1 to 2 business days after payment is confirmed."
+      ]
+    },
+
+    {
+      "tag": "delivery_states",
+      "patterns": [
+        "do you deliver to my state", "which states", "states covered",
+        "abuja", "lagos", "kano", "port harcourt", "ibadan",
+        "do you cover my area", "is my state available"
+      ],
+      "responses": [
+        "We deliver to select states across Nigeria. Go to checkout and select your state to see if we cover your area. If your state is not listed, contact us on WhatsApp at +234 812 000 1234 before placing your order and we will try to arrange a custom delivery."
+      ]
+    },
+
+    {
+      "tag": "delivery_time",
+      "patterns": [
+        "how long does delivery take", "delivery time", "when will i get it",
+        "how many days", "delivery timeline", "how fast"
+      ],
+      "responses": [
+        "Orders are typically ready for collection within 1 to 2 business days after payment is confirmed. This depends on your state. The estimated timeline is shown at checkout."
+      ]
+    },
+
+    {
+      "tag": "delivery_fee",
+      "patterns": [
+        "delivery fee", "shipping fee", "how much is delivery",
+        "shipping cost", "free shipping", "delivery charge"
+      ],
+      "responses": [
+        "Shipping fees vary by state and are shown clearly at checkout before you pay. We do not currently offer free shipping."
+      ]
+    },
+
+    {
+      "tag": "delivery_code",
+      "patterns": [
+        "delivery code", "what is delivery code", "how does the code work",
+        "8 digit code", "4 digits", "collection code", "order code",
+        "forgot my code", "lost my code", "where is my code"
+      ],
+      "responses": [
+        "Every order has an 8-digit delivery code. The first 4 digits are written on the physical package by our team. The last 4 digits are shown in your order confirmation on the website. When collecting, give the vendor all 8 digits to verify your identity. If you lose your last 4 digits, log into your account and go to Order Tracking to find them. Delivery codes expire 7 days after the order is marked as shipped."
+      ]
+    },
+
+    {
+      "tag": "track_order",
+      "patterns": [
+        "track my order", "where is my order", "order status",
+        "has my order shipped", "order tracking", "track order",
+        "check my order", "order history"
+      ],
+      "responses": [
+        "Log into your account, go to your profile, and click on the order under Order History. You will see a live status tracker showing whether your order is paid, processing, shipped, or ready for collection."
+      ]
+    },
+
+    {
+      "tag": "modify_cancel_order",
+      "patterns": [
+        "cancel order", "change order", "modify order", "cancel my order",
+        "i want to cancel", "edit my order", "wrong order"
+      ],
+      "responses": [
+        "Orders cannot be modified after payment is confirmed. If you need to make a change urgently, contact us immediately via the shipping complaint chat in your Order Tracking page before the order is dispatched."
+      ]
+    },
+
+    {
+      "tag": "bulk_orders",
+      "patterns": [
+        "bulk order", "corporate order", "multiple units", "office order",
+        "business purchase", "wholesale", "large order", "company purchase"
+      ],
+      "responses": [
+        "I'm going to connect you with a team member for this. For bulk or corporate orders, please contact us on WhatsApp at +234 812 000 1234 for a custom quote. Someone will respond during business hours."
+      ]
+    },
+
+    {
+      "tag": "returns",
+      "patterns": [
+        "return", "refund", "exchange", "send back", "return policy",
+        "can i return", "how do i return", "i want a refund",
+        "wrong item", "return an item", "return window"
+      ],
+      "responses": [
+        "We handle returns on a case-by-case basis. Eligible reasons include receiving the wrong item, a dead-on-arrival device (not powering on at all), or the wrong item delivered. To request a return, open a shipping complaint chat from your Order Tracking page within 24 hours of collecting your order. Include your order code and a description of the issue."
+      ]
+    },
+
+    {
+      "tag": "refund_timeline",
+      "patterns": [
+        "how long refund", "when will i get my refund", "refund processing",
+        "refund time", "how long does refund take"
+      ],
+      "responses": [
+        "Approved refunds are processed within 3 to 5 business days back to your original payment method."
+      ]
+    },
+
+    {
+      "tag": "not_eligible_return",
+      "patterns": [
+        "change of mind", "i don't want it anymore", "i changed my mind",
+        "can i return if i don't like it", "software issue", "return damaged by me"
+      ],
+      "responses": [
+        "Returns are not eligible for change of mind after delivery, damage caused by the customer after collection, or software issues on a working device. If you received the wrong item or a dead-on-arrival device, open a shipping complaint from your Order Tracking page within 24 hours."
+      ]
+    },
+
+    {
+      "tag": "warranty",
+      "patterns": [
+        "warranty", "guarantee", "how long is warranty", "does it come with warranty",
+        "product warranty", "manufacturer warranty", "warranty period"
+      ],
+      "responses": [
+        "Products carry the standard manufacturer warranty. The warranty period varies by brand and product. DeMARK Tech does not provide additional warranty beyond what the manufacturer offers."
+      ]
+    },
+
+    {
+      "tag": "complaint",
+      "patterns": [
+        "complaint", "problem with my order", "issue with order",
+        "damaged item", "broken", "not working", "wrong item received",
+        "item not as described", "i have a problem", "missing item",
+        "order complaint", "shipping complaint"
+      ],
+      "responses": [
+        "I'm sorry to hear that. For order complaints, please use the shipping complaint chat in your Order Tracking page — not WhatsApp. Open the complaint within 24 hours of collecting your order and include your order code and a description of the issue. Our team will review and respond during business hours."
+      ]
+    },
+
+    {
+      "tag": "physical_store",
+      "patterns": [
+        "physical store", "walk in", "shop address", "can i visit",
+        "showroom", "office", "come to your store", "your location"
+      ],
+      "responses": [
+        "We do not have a walk-in shop. All orders are placed online at demark.tech and collected from our vendor locations. Vendor addresses are shown at checkout and on your order confirmation."
+      ]
+    },
+
+    {
+      "tag": "trade_in",
+      "patterns": [
+        "trade in", "buy my laptop", "accept used devices", "sell my laptop",
+        "exchange old for new", "swap", "buy used"
+      ],
+      "responses": [
+        "We do not currently offer trade-ins or buy used devices."
+      ]
+    },
+
+    {
+      "tag": "brands",
+      "patterns": [
+        "what brands", "brands you carry", "do you sell apple",
+        "do you sell dell", "do you sell hp", "do you sell lenovo",
+        "do you sell asus", "do you sell msi", "logitech", "corsair",
+        "razer", "hyperx", "samsung accessories"
+      ],
+      "responses": [
+        "For laptops and desktops we carry Apple, Dell, HP, Lenovo, Asus, MSI, Acer, Samsung, Huawei, and custom builds. For accessories we carry brands including Logitech, Corsair, Razer, HyperX, Samsung, and Seagate among others. Stock varies — browse the website to see what is currently available."
+      ]
+    },
+
+    {
+      "tag": "sunday_closed",
+      "patterns": [
+        "are you open sunday", "sunday support", "open on sunday",
+        "public holiday", "open on holiday"
+      ],
+      "responses": [
+        "We are closed on Sundays and public holidays. Support is available Monday to Friday 9AM–8PM and Saturday 10AM–6PM. The website is available 24/7 for browsing and ordering."
+      ]
+    }
+
+  ]
+}
